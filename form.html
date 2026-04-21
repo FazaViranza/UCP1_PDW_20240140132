@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html">Home</a>
+  <a href="gallery.html">Catalog</a>
+</nav>
+
+<section class="form-section">
+  <h1>Order Now</h1>
+  <form onsubmit="return submitForm()">
+    <input type="text" id="nama" placeholder="Nama" required>
+    <input type="text" id="telp" placeholder="No Telepon" required>
+    <input type="text" id="alamat" placeholder="Alamat" required>
+
+    <div>
+      <label><input type="radio" name="jenis" value="Makanan" checked> Makanan</label>
+      <label><input type="radio" name="jenis" value="Minuman"> Minuman</label>
+    </div>
+
+    <input type="text" id="menu" placeholder="Nama Menu" required>
+    <input type="number" id="jumlah" placeholder="Jumlah" required>
+    <input type="date" id="tanggal" required>
+
+    <button type="submit">Submit</button>
+  </form>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
